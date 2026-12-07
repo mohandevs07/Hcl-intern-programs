@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Downloaded datasets (do not push datasets to GitHub)
+datasets/
+data/
+
+# Generated model weights and experiment outputs
+models/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+results/
+lightning_logs/
