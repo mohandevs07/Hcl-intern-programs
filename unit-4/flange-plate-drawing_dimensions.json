@@ -1,0 +1,83 @@
+{
+    "drawing_number": "SMP-101",
+    "units": "millimetres",
+    "dimensions": [
+        {
+            "dimension": "A",
+            "value": "8",
+            "tolerance": "",
+            "feature": "",
+            "page": "1",
+            "confidence": "high"
+        },
+        {
+            "dimension": "B",
+            "value": "7",
+            "tolerance": "",
+            "feature": "",
+            "page": "1",
+            "confidence": "high"
+        },
+        {
+            "dimension": "C",
+            "value": "6",
+            "tolerance": "",
+            "feature": "",
+            "page": "1",
+            "confidence": "high"
+        },
+        {
+            "dimension": "D",
+            "value": "5",
+            "tolerance": "",
+            "feature": "",
+            "page": "1",
+            "confidence": "high"
+        },
+        {
+            "dimension": "76",
+            "value": "76",
+            "tolerance": "",
+            "feature": "",
+            "page": "1",
+            "confidence": "high"
+        },
+        {
+            "dimension": "100",
+            "value": "100",
+            "tolerance": "",
+            "feature": "",
+            "page": "1",
+            "confidence": "high"
+        },
+        {
+            "dimension": "Ø40 THRU",
+            "value": "40",
+            "tolerance": "",
+            "feature": "hole diameter",
+            "page": "1",
+            "confidence": "medium"
+        },
+        {
+            "dimension": "4X Ø9 THRU",
+            "value": "9",
+            "tolerance": "",
+            "feature": "holes diameter",
+            "page": "1",
+            "confidence": "medium"
+        },
+        {
+            "dimension": "R8 TYP",
+            "value": "8",
+            "tolerance": "",
+            "feature": "radius",
+            "page": "1",
+            "confidence": "medium"
+        }
+    ],
+    "uncertain_items": [
+        "TOLERANCES: X ±0.5 X.X ±0.2",
+        "ANGLES ±0.5°",
+        "SURFACE FINISH Ra 3.2 MAX"
+    ]
+}
