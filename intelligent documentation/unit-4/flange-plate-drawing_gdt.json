@@ -1,0 +1,37 @@
+{
+    "gdt_symbols": [
+        {
+            "symbol": "X",
+            "meaning": "Unilateral tolerance for dimension, indicating a tolerance zone centered on the dimension value",
+            "tolerance_value": "±0.5",
+            "datum_reference": "",
+            "modifiers": [],
+            "confidence": "high"
+        },
+        {
+            "symbol": "X.X",
+            "meaning": "Unilateral tolerance for dimension, indicating a tolerance zone centered on the dimension value",
+            "tolerance_value": "±0.2",
+            "datum_reference": "",
+            "modifiers": [],
+            "confidence": "medium"
+        },
+        {
+            "symbol": "±",
+            "meaning": "Unilateral tolerance for angles",
+            "tolerance_value": "±0.5°",
+            "datum_reference": "",
+            "modifiers": [],
+            "confidence": "high"
+        },
+        {
+            "symbol": "Ra",
+            "meaning": "Surface roughness tolerance",
+            "tolerance_value": "3.2 max",
+            "datum_reference": "",
+            "modifiers": [],
+            "confidence": "high"
+        }
+    ],
+    "uncertain_items": []
+}
